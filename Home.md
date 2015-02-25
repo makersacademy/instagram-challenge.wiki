@@ -1,10 +1,11 @@
 Common Problems
 ---------------
 
-* Understanding absolute/relative paths 
-* Asset pipeline
-* routes.rb
-* lack of model tests
-* lack of connection between models
-* incorrectly wiring up javascript to the DOM
-* no secrets.yml
+* Differentiating between relative and root-relative paths 
+* Understanding the Asset Pipeline
+* Generating unnecessary routes using `resources` in routes.rb
+* Lack of model tests
+* Insufficient feature tests
+* Lack of connection between models
+* Incorrectly wiring up javascript to the DOM
+* Using .gitignore with secrets.yml

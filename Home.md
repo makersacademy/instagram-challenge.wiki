@@ -6,6 +6,8 @@ Common Problems
 * Generating unnecessary routes using `resources` in routes.rb
 * Lack of model tests
 * Insufficient feature tests
+* Creating tests with multiple expectations
+* Test expectations inconsistent with test description/ requirement.
 * Lack of connection between models
 * Incorrectly wiring up javascript to the DOM
 * Using .gitignore with secrets.yml
